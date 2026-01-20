@@ -6,11 +6,15 @@
 </head>
 <body>
 
-  <button onclick="redirect()">Go to OAuth</button>
+  <button onclick="redirect()">Go to OAuth [PF]</button>
+  <button onclick="redirect2()">Go to OAuth [PJ]</button>
 
   <script>
     function redirect() {
       window.location.href = "https://oauth.hm.bb.com.br/ui/authorize?response_type=code&client_id=eyJpZCI6IjA0NjFhMCIsImNvZGlnb1B1YmxpY2Fkb3IiOjAsImNvZGlnb1NvZnR3YXJlIjo4OTI4NSwic2VxdWVuY2lhbEluc3RhbGFjYW8iOjR9&redirect_uri=https%3A%2F%2Fteste.com%2Fjhon&profiles=pf&scope=openid-otp%20cpf%20CUSTOMERS_PERSONAL_IDENTIFICATIONS_READ%20profile&state=oi";
+    }
+    function redirect2() {
+      window.location.href = "https://oauth.hm.bb.com.br/ui/authorize?response_type=code&profiles=pj&client_id=eyJpZCI6IjMyMDRiNGQtMjRmNC0iLCJjb2RpZ29QdWJsaWNhZG9yIjowLCJjb2RpZ29Tb2Z0d2FyZSI6MTAwNjIsInNlcXVlbmNpYWxJbnN0YWxhY2FvIjoxfQ&redirect_uri=https%3A%2F%2Fteste.bb.com.br%2Foauth&scope=openid";
     }
   </script>
 
